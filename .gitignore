@@ -1,0 +1,26 @@
+﻿# Dependencies
+node_modules
+
+# Build output
+dist
+out
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+.vercel
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+# Video backups and stray downloads
+public/videos/_backup/
+*.crdownload
+*.exe
+

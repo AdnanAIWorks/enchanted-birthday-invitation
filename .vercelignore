@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+!.env.example
+.vercel
+out
+*.crdownload
+*.exe
+Unconfirmed*.crdownload
+public/videos/_backup
