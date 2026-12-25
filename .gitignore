@@ -24,3 +24,4 @@ public/videos/_backup/
 *.crdownload
 *.exe
 
+.perch/
